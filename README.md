@@ -1,6 +1,7 @@
-# Overview
+# practice-gumball-machine
 
-Using OOP principles design a Gumball Machine
+## Overview
+Use OOP principles to design a Gumball Machine
 
 ## Requirements
 
@@ -10,6 +11,7 @@ This is an open-ended problem so you can design it however you wish.  However, h
 * You need to crank to purchase
 * Machine should release item
 * Gumball machine should be smart and deny crank if inventory is empty.
+* Inventory items are identified by `Long` id and should be randomly selected.
 
 ## Testing
 
