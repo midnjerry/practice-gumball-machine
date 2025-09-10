@@ -17,7 +17,13 @@ This is an open-ended problem so you can design it however you wish.  However, h
 
 This project has been enabled with Junit5.  Your goal is to reach 100% test coverage
 
-## Walkthrough
+## Learning Objectives
+* Object-Oriented Programming
+* Setting up DTOs (Data Transfer Objects)
+* Unit Testing
+* Using Mockito to test dependencies
+
+## Notes
 
 A object-oriented class can be defined into two components:
 * State
